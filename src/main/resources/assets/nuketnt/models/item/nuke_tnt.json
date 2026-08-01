@@ -1,3 +1,6 @@
 {
-  "parent": "nuketnt:block/nuke_side"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nuketnt:item/nuke_side"
+  }
 }
