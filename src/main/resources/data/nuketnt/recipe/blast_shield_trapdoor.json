@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OO ",
+    "OO ",
+    "   "
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "nuketnt:blast_shield_trapdoor",
+    "count": 2
+  }
+}

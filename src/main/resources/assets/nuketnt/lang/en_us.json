@@ -1,0 +1,18 @@
+{
+  "block.nuketnt.nuke_tnt": "Nuclear Bomb",
+  "item.nuketnt.nuke_tnt": "Nuclear Bomb",
+  "block.nuketnt.hydrogen_bomb": "Hydrogen Bomb",
+  "item.nuketnt.hydrogen_bomb": "Hydrogen Bomb",
+  "item.nuketnt.uranium_item": "Uranium Block",
+  "block.nuketnt.blast_shield_door": "Blast Shield Door",
+  "item.nuketnt.blast_shield_door": "Blast Shield Door",
+  "block.nuketnt.blast_shield_trapdoor": "Blast Shield Trapdoor",
+  "item.nuketnt.blast_shield_trapdoor": "Blast Shield Trapdoor",
+  "itemGroup.nuketnt.nuke_tab": "Nuclear Weapons",
+  "itemGroup.nuketnt": "Nuclear Weapons",
+  "message.nuketnt.nuke_activated": "💥 Nuclear bomb activated, falling!",
+  "message.nuketnt.hydrogen_activated": "💥 Hydrogen bomb activated! Prepare for fusion!",
+  "message.nuketnt.ate_uranium": "☢ You ate uranium! Radiation is eating your body!",
+  "message.nuketnt.radiation": "☢ You have been irradiated!",
+  "message.nuketnt.hydrogen_radiation": "☢ You have been irradiated by the hydrogen bomb! More deadly than the atomic bomb!"
+}

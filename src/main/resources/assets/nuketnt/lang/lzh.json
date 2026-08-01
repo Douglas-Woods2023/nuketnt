@@ -1,0 +1,14 @@
+{
+  "block.nuketnt.nuke_tnt": "原子裂彈",
+  "item.nuketnt.nuke_tnt": "原子裂彈",
+  "block.nuketnt.hydrogen_bomb": "氫合彈",
+  "item.nuketnt.hydrogen_bomb": "氫合彈",
+  "item.nuketnt.uranium_item": "鈾錠",
+  "itemGroup.nuketnt.nuke_tab": "核兵",
+  "itemGroup.nuketnt": "核兵",
+  "message.nuketnt.nuke_activated": "💥 原子裂彈既啟，將墜！",
+  "message.nuketnt.hydrogen_activated": "💥 氫合彈既啟，聚變將至！",
+  "message.nuketnt.ate_uranium": "☢ 爾食鈾錠，輻傷爾身！",
+  "message.nuketnt.radiation": "☢ 爾受核輻！",
+  "message.nuketnt.hydrogen_radiation": "☢ 爾受氫合彈輻，甚於原子裂彈！"
+}

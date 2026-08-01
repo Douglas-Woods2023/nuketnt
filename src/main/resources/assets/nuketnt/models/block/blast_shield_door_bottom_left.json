@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "nuketnt:block/blast_shield_door_bottom"
+  }
+}

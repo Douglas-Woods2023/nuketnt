@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OIO",
+    "TNI",
+    "OIO"
+  ],
+  "key": {
+    "O": "minecraft:obsidian",
+    "T": "minecraft:tnt",
+    "N": "nuketnt:nuke_tnt",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "nuketnt:hydrogen_bomb",
+    "count": 1
+  }
+}

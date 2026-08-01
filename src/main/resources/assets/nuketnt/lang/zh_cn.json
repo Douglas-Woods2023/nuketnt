@@ -1,0 +1,18 @@
+{
+  "block.nuketnt.nuke_tnt": "原子弹",
+  "item.nuketnt.nuke_tnt": "原子弹",
+  "block.nuketnt.hydrogen_bomb": "氢弹",
+  "item.nuketnt.hydrogen_bomb": "氢弹",
+  "item.nuketnt.uranium_item": "铀块",
+  "block.nuketnt.blast_shield_door": "防爆门",
+  "item.nuketnt.blast_shield_door": "防爆门",
+  "block.nuketnt.blast_shield_trapdoor": "防爆活板门",
+  "item.nuketnt.blast_shield_trapdoor": "防爆活板门",
+  "itemGroup.nuketnt.nuke_tab": "核武器",
+  "itemGroup.nuketnt": "核武器",
+  "message.nuketnt.nuke_activated": "💥 核弹已激活，正在下落！",
+  "message.nuketnt.hydrogen_activated": "💥 氢弹已激活！准备迎接聚变！",
+  "message.nuketnt.ate_uranium": "☢ 你吃了铀块！辐射侵蚀着你的身体！",
+  "message.nuketnt.radiation": "☢ 你受到了核辐射！",
+  "message.nuketnt.hydrogen_radiation": "☢ 你受到了氢弹辐射！比原子弹更致命！"
+}
