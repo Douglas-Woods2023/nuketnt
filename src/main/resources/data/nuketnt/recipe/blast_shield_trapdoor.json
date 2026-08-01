@@ -6,8 +6,7 @@
     "   "
   ],
   "key": {
-    "O": "minecraft:obsidian",
-    "I": "minecraft:iron_ingot"
+    "O": "minecraft:obsidian"
   },
   "result": {
     "id": "nuketnt:blast_shield_trapdoor",
