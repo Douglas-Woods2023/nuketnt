@@ -1,25 +1,175 @@
+# Nuke TNT Mod
 
-Installation information
-=======
+[![Mod Version](https://img.shields.io/badge/version-26.2.0.1-blue)](https://github.com/Douglas-Woods2023/nuketnt)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiation mechanics, and blast-proof building blocks to your world.
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+---
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+## Features
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+### ☢️ Atomic Bomb
+- Fission-based explosion with **50.0** blast power
+- **200-block** radiation radius
+- 5-second fuse timer
+- Redstone trigger compatible
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+### 💥 Hydrogen Bomb
+- Fusion-based explosion with **120.0** primary blast
+- **Secondary explosion** (80.0 power) after 1.5 seconds
+- **300-block** radiation radius
+- The ultimate weapon — use with extreme caution
+
+### ☢️ Radiation System
+- Applies Poison, Nausea, Weakness, and Wither effects
+- Duration scales based on distance from blast center (5-60 seconds)
+- **Full Copper Armor** provides immunity to external radiation
+- **WARNING**: Eating a Uranium Block bypasses all armor protection
+
+### 🛡️ Blast-Proof Blocks
+- **Blast Shield Door**: 1200 blast resistance (Obsidian tier)
+- **Blast Shield Trapdoor**: 1200 blast resistance
+- Only mineable with **Diamond Pickaxe** or **Netherite Pickaxe**
+
+### ⚙️ Uranium Mechanics
+- Carrying Uranium in inventory applies ongoing radiation
+- Eating Uranium applies 30 seconds of unavoidable radiation
+- Can be crafted from Quartz, Redstone, and Iron Ingots
+
+### 🔴 Redstone Compatibility
+- Atomic Bomb: 5-second delay on signal
+- Hydrogen Bomb: Instant activation on signal
+
+---
+
+## Recipes
+
+### Uranium Block
+```
+┌───┬───┬───┐
+│ Q │ R │ Q │
+├───┼───┼───┤
+│ R │ I │ R │
+├───┼───┼───┤
+│ Q │ R │ Q │
+└───┴───┴───┘
+```
+- **Q** = Quartz
+- **R** = Redstone
+- **I** = Iron Ingot
+
+### Atomic Bomb
+```
+┌───┬───┬───┐
+│ O │ I │ O │
+├───┼───┼───┤
+│ T │ U │ I │
+├───┼───┼───┤
+│ O │ I │ O │
+└───┴───┴───┘
+```
+- **O** = Obsidian
+- **I** = Iron Ingot
+- **T** = TNT
+- **U** = Uranium Block
+
+### Hydrogen Bomb
+```
+┌───┬───┬───┐
+│ O │ I │ O │
+├───┼───┼───┤
+│ T │ N │ I │
+├───┼───┼───┤
+│ O │ I │ O │
+└───┴───┴───┘
+```
+- **O** = Obsidian
+- **I** = Iron Ingot
+- **T** = TNT
+- **N** = Atomic Bomb
+
+### Blast Shield Door
+```
+┌───┬───┬───┐
+│ O │ O │ O │
+├───┼───┼───┤
+│ O │ I │ O │
+├───┼───┼───┤
+│ O │ O │ O │
+└───┴───┴───┘
+```
+- **O** = Obsidian
+- **I** = Iron Ingot
+
+### Blast Shield Trapdoor
+```
+┌───┬───┬───┐
+│ O │ O │ O │
+├───┼───┼───┤
+│ O │ I │ O │
+├───┼───┼───┤
+│ O │ O │ O │
+└───┴───┴───┘
+```
+- **O** = Obsidian
+- **I** = Iron Ingot
+
+---
+
+## Installation
+
+1. Install [NeoForge](https://neoforged.net/) for Minecraft **1.21.4**
+2. Download the mod JAR file
+3. Place it in your `mods` folder
+4. Launch the game
+
+---
+
+## Requirements
+
+- **Minecraft**: 1.21.4
+- **NeoForge**: 26.2 or later
+- **Java**: 21
+
+---
+
+## Language Support
+
+- 🇺🇸 English (US)
+- 🇨🇳 Simplified Chinese (中国大陆)
+- 🇹🇼 Traditional Chinese (台灣)
+- 🇭🇰 Traditional Chinese (香港)
+- 📜 Classical Chinese (文言文)
+
+---
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0**.
+
+See the [LICENSE](LICENSE) file for details.
+
+---
+
+## Disclaimer
+
+**Use responsibly.** This mod adds weapons of mass destruction to your Minecraft world. Always backup your world before testing. The author is not responsible for any accidental destruction of builds, worlds, or friendships.
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome! Please follow the NeoForge development guidelines.
+
+---
+
+## Acknowledgments
+
+- Built with [NeoForge](https://neoforged.net/)
+- Inspired by real-world nuclear physics (in a simplified, game-friendly way)
+- Thanks to the Minecraft modding community for endless inspiration
+
+---
+
+**☢️ In the shadow of the mushroom cloud, there is no shelter. Only silence. ☢️**
