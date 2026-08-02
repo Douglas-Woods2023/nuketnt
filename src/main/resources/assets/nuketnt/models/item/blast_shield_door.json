@@ -1,3 +1,6 @@
 {
-  "parent": "nuketnt:block/blast_shield_door"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "nuketnt:item/blast_shield_door"
+  }
 }
