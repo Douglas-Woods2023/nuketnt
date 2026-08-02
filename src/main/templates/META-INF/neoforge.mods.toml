@@ -41,7 +41,12 @@ logoFile = "assets/nuketnt/icon.png"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Adds nuclear weapons to Minecraft,
+including atomic bombs, hydrogen bombs, radiation mechanics, and blast-proof building blocks.
+Use with caution.
+GitHub: https://github.com/Douglas_Woods2023/nuketnt/
+Mod code creation: Douglas Woods (GitHub: @Douglas-Woods2023)
+Mod texture creation: Juno Zhao (GitHub: @juno-zhao)
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
