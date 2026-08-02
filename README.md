@@ -119,7 +119,7 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 
 ## Installation
 
-1. Install [NeoForge](https://neoforged.net/) for Minecraft **1.21.4**
+1. Install [NeoForge](https://neoforged.net/) for Minecraft **26.2**
 2. Download the mod JAR file
 3. Place it in your `mods` folder
 4. Launch the game
@@ -128,9 +128,9 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 
 ## Requirements
 
-- **Minecraft**: 1.21.4
+- **Minecraft**: 26.2.x
 - **NeoForge**: 26.2 or later
-- **Java**: 21
+- **Java**: 25 or later
 
 ---
 
