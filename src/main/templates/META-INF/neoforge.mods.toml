@@ -37,7 +37,7 @@ logoFile = "assets/nuketnt/icon.png"
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-#authors=""
+authors="Douglas Woods, Juno Zhao"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
