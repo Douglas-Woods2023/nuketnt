@@ -7,3 +7,17 @@ pluginManagement {
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
 }
+
+dependencyResolutionManagement {
+    repositoriesMode = RepositoriesMode.PREFER_SETTINGS
+    repositories {
+        maven { url = uri('/home/douglas/local-maven') }   // 本地仓库放最前，见问题二
+        maven { url = uri("https://neoforged.forgecdn.net/releases") }      // NeoForged 镜像
+        maven { url = uri("https://neoforged.forgecdn.net/mojang-meta") }   // Mojang Meta 镜像
+        maven { url = uri("https://libraries.minecraft.net") }              // Mojang 库（直连）
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+

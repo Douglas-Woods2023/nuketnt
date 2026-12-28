@@ -8,6 +8,8 @@
   "item.nuketnt.blast_shield_door": "防爆門",
   "block.nuketnt.blast_shield_trapdoor": "防爆活板門",
   "item.nuketnt.blast_shield_trapdoor": "防爆活板門",
+  "item.nuketnt.throwable_nuke": "可拋擲核彈",
+  "item.nuketnt.throwable_hydrogen": "可拋擲氫合彈",
   "itemGroup.nuketnt.nuke_tab": "核兵",
   "itemGroup.nuketnt": "核兵",
   "message.nuketnt.nuke_activated": "💥 原子裂彈既啟，將墜！",

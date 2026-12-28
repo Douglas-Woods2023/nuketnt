@@ -8,6 +8,8 @@
   "item.nuketnt.blast_shield_door": "Blast Shield Door",
   "block.nuketnt.blast_shield_trapdoor": "Blast Shield Trapdoor",
   "item.nuketnt.blast_shield_trapdoor": "Blast Shield Trapdoor",
+  "item.nuketnt.throwable_nuke": "Throwable Nuclear Bomb",
+  "item.nuketnt.throwable_hydrogen": "Throwable Hydrogen Bomb",
   "itemGroup.nuketnt.nuke_tab": "Nuclear Weapons",
   "itemGroup.nuketnt": "Nuclear Weapons",
   "message.nuketnt.nuke_activated": "💥 Nuclear bomb activated, falling!",

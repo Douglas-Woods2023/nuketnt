@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.143'
+    id 'net.neoforged.moddev' version '2.0.151'
     id 'idea'
 }
 
@@ -42,15 +42,23 @@ base {
 // Mojang ships Java 25 to end users in 26.2, so mods should target Java 25.
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
+neoFormRuntime {
+    version = "2.0.30"
+}
+
 neoForge {
     // Specify the version of NeoForge to use.
-    version = project.neo_version
+    // version = project.neo_version
 
     // This line is optional. Access Transformers are automatically detected
     // accessTransformers = project.files('src/main/resources/META-INF/accesstransformer.cfg')
 
     // Default run configurations.
-    // These can be tweaked, removed, or duplicated as needed.
+    enable {
+        version = project.neo_version
+        disableRecompilation = true
+    }
+
     runs {
         client {
             client()

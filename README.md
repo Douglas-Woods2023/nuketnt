@@ -1,6 +1,6 @@
 # Nuke TNT Mod
 
-[![Mod Version](https://img.shields.io/badge/version-26.2.0.1-blue)](https://github.com/Douglas-Woods2023/nuketnt)
+[![Mod Version](https://img.shields.io/badge/version-1.0.0+26.4.1-blue)](https://github.com/Douglas-Woods2023/nuketnt)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiation mechanics, and blast-proof building blocks to your world.
@@ -92,11 +92,11 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 ### Blast Shield Door
 ```
 ┌───┬───┬───┐
-│ O │ O │ O │
+│ O │ O │   │
 ├───┼───┼───┤
-│ O │ I │ O │
+│ O │ I │   │
 ├───┼───┼───┤
-│ O │ O │ O │
+│ O │ O │   │
 └───┴───┴───┘
 ```
 - **O** = Obsidian
@@ -105,21 +105,42 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 ### Blast Shield Trapdoor
 ```
 ┌───┬───┬───┐
-│ O │ O │ O │
+│ O │ O │   │
 ├───┼───┼───┤
-│ O │ I │ O │
+│ O │ O │   │
 ├───┼───┼───┤
-│ O │ O │ O │
+│   │   │   │
 └───┴───┴───┘
 ```
 - **O** = Obsidian
-- **I** = Iron Ingot
 
----
+### Throwable Atomic Bomb
+```
+┌───┬───┬───┐
+│   │   │   │
+├───┼───┼───┤
+│   │ N │   │
+├───┼───┼───┤
+│   │   │   │
+└───┴───┴───┘
+```
+- **N** = Atomic Bomb
+
+### Throwable Hydrogen Bomb
+```
+┌───┬───┬───┐
+│   │   │   │
+├───┼───┼───┤
+│   │ H │   │
+├───┼───┼───┤
+│   │   │   │
+└───┴───┴───┘
+```
+- **H** = Hydrogen Bomb
 
 ## Installation
 
-1. Install [NeoForge](https://neoforged.net/) for Minecraft **26.2**
+1. Install [NeoForge](https://neoforged.net/) for Minecraft **26.4.1**
 2. Download the mod JAR file
 3. Place it in your `mods` folder
 4. Launch the game
@@ -128,8 +149,8 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 
 ## Requirements
 
-- **Minecraft**: 26.2.x
-- **NeoForge**: 26.2 or later
+- **Minecraft**: 26.4.1
+- **NeoForge**: 26.4.1 or later
 - **Java**: 25 or later
 
 ---
@@ -138,7 +159,7 @@ A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiat
 
 - 🇺🇸 English (US)
 - 🇨🇳 Simplified Chinese (中国大陆)
-- 🇹🇼 Traditional Chinese (台灣)
+- ?? Traditional Chinese (台灣)
 - 🇭🇰 Traditional Chinese (香港)
 - 📜 Classical Chinese (文言文)
 

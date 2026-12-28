@@ -1,8 +1,10 @@
 package org.minisoft.nuketnt;
 
+import net.minecraft.core.dispenser.DispenseBehavior;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import org.minisoft.nuketnt.block.BlastShieldDoorBlock;
 import org.minisoft.nuketnt.block.BlastShieldTrapdoorBlock;
@@ -10,6 +12,10 @@ import org.minisoft.nuketnt.block.NukeTNTBlock;
 import org.minisoft.nuketnt.entity.FallingNukeEntity;
 import org.minisoft.nuketnt.block.HydrogenBombBlock;
 import org.minisoft.nuketnt.entity.FallingHydrogenEntity;
+import org.minisoft.nuketnt.entity.HydrogenProjectile;
+import org.minisoft.nuketnt.entity.NukeProjectile;
+import org.minisoft.nuketnt.item.ThrowableHydrogenItem;
+import org.minisoft.nuketnt.item.ThrowableNukeItem;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -18,10 +24,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.material.MapColor;
@@ -40,6 +42,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.resources.Identifier;
 
+import java.util.List;
 import java.util.Set;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -128,6 +131,35 @@ public class NukeMod {
     public static final DeferredItem<BlockItem> BLAST_SHIELD_TRAPDOOR_ITEM =
             ITEMS.registerSimpleBlockItem("blast_shield_trapdoor", BLAST_SHIELD_TRAPDOOR);
 
+    public static final ResourceKey<List<DispenseBehavior>> NUKE_DISPENSE =
+            ResourceKey.create(Registries.DISPENSE_BEHAVIOR,
+                    Identifier.fromNamespaceAndPath(MODID, "throwable_nuke"));
+
+    public static final ResourceKey<List<DispenseBehavior>> HYDROGEN_DISPENSE =
+            ResourceKey.create(Registries.DISPENSE_BEHAVIOR,
+                    Identifier.fromNamespaceAndPath(MODID, "throwable_hydrogen"));
+    // 可抛掷核弹和氢弹物品注册
+    public static final DeferredItem<Item> THROWABLE_NUKE = ITEMS.registerItem("throwable_nuke",
+            ThrowableNukeItem::new, () -> new Item.Properties().dispensed(NUKE_DISPENSE));
+
+    public static final DeferredItem<Item> THROWABLE_HYDROGEN = ITEMS.registerItem("throwable_hydrogen",
+            ThrowableHydrogenItem::new, () -> new Item.Properties().dispensed(HYDROGEN_DISPENSE));
+
+    // 可抛掷核弹和氢弹实体注册
+    public static final DeferredHolder<EntityType<?>, EntityType<NukeProjectile>> NUKE_PROJECTILE =
+            ENTITY_TYPES.register("nuke_projectile", () -> EntityType.Builder.<NukeProjectile>of(NukeProjectile::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(MODID, "nuke_projectile"))));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<HydrogenProjectile>> HYDROGEN_PROJECTILE =
+            ENTITY_TYPES.register("hydrogen_projectile", () -> EntityType.Builder.<HydrogenProjectile>of(HydrogenProjectile::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(MODID, "hydrogen_projectile"))));
+
     // Creates a creative tab with the id "examplemod:example_tab" for the example item, that is placed after the combat tab
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXAMPLE_TAB = CREATIVE_MODE_TABS.register("nuketnt_tab", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.nuketnt")) //The language key for the title of your CreativeModeTab
@@ -139,6 +171,8 @@ public class NukeMod {
                 output.accept(HYDROGEN_BOMB_BLOCK_ITEM.get());
                 output.accept(BLAST_SHIELD_DOOR_ITEM.get());
                 output.accept(BLAST_SHIELD_TRAPDOOR_ITEM.get());
+                output.accept(THROWABLE_NUKE.get());
+                output.accept(THROWABLE_HYDROGEN.get());
             }).build());
 
     // The constructor for the mod class is the first code that is run when your mod is loaded.
@@ -165,7 +199,7 @@ public class NukeMod {
         modEventBus.addListener(this::addCreative);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
