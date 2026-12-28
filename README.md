@@ -1,6 +1,6 @@
 # Nuke TNT Mod
 
-[![Mod Version](https://img.shields.io/badge/version-1.0.0+26.4.1-blue)](https://github.com/Douglas-Woods2023/nuketnt)
+[![Mod Version](https://img.shields.io/badge/version-1.1.0+26.4.1-blue)](https://github.com/Douglas-Woods2023/nuketnt)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A Minecraft nuclear weapons mod that brings atomic bombs, hydrogen bombs, radiation mechanics, and blast-proof building blocks to your world.
