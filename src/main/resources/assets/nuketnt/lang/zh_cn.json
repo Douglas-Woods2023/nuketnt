@@ -12,6 +12,7 @@
   "item.nuketnt.throwable_hydrogen": "可抛掷氢弹",
   "itemGroup.nuketnt.nuke_tab": "核武器",
   "itemGroup.nuketnt": "核武器",
+  "key.nuketnt.throw_bomb": "投掷炸弹",
   "message.nuketnt.nuke_activated": "💥 核弹已激活，正在下落！",
   "message.nuketnt.hydrogen_activated": "💥 氢弹已激活！准备迎接聚变！",
   "message.nuketnt.ate_uranium": "☢ 你吃了铀块！辐射侵蚀着你的身体！",
